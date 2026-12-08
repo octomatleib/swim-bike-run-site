@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T18:23:51.966670",
+  "generated_at": "2026-12-08T17:38:20.222248",
   "summary": {
-    "total_activities": 77,
-    "total_distance_km": 860.7462735595702,
-    "total_duration_hours": 55.00250382317437,
-    "total_calories": 37071.0,
+    "total_activities": 78,
+    "total_distance_km": 867.1106837158202,
+    "total_duration_hours": 55.629663789537226,
+    "total_calories": 37555.0,
     "by_type": {
       "running": {
-        "count": 45,
-        "total_distance_km": 291.1013907470703,
-        "avg_distance_km": 6.46891979437934,
-        "total_duration_hours": 29.276590974595813,
-        "avg_duration_hours": 0.6505909105465736,
-        "total_calories": 22337.0
+        "count": 46,
+        "total_distance_km": 297.46580090332037,
+        "avg_distance_km": 6.4666478457243555,
+        "total_duration_hours": 29.90375094095866,
+        "avg_duration_hours": 0.6500815421947534,
+        "total_calories": 22821.0
       },
       "cycling": {
         "count": 31,
@@ -196,18 +196,20 @@
           "distance_km": 39.35377001953125
         }
       }
+    },
+    {
+      "month": "2026-12",
+      "total_activities": 1,
+      "total_distance_km": 6.36441015625,
+      "by_type": {
+        "running": {
+          "count": 1,
+          "distance_km": 6.36441015625
+        }
+      }
     }
   ],
   "weekly_trends": [
-    {
-      "week": "2026-08-24/2026-08-30",
-      "week_start": "2026-08-24T00:00:00",
-      "total_distance_km": 25.501650390625,
-      "activities": 1,
-      "by_type": {
-        "cycling": 25.501650390625
-      }
-    },
     {
       "week": "2026-08-31/2026-09-06",
       "week_start": "2026-08-31T00:00:00",
@@ -308,9 +310,26 @@
       "by_type": {
         "running": 6.40308984375
       }
+    },
+    {
+      "week": "2026-12-07/2026-12-13",
+      "week_start": "2026-12-07T00:00:00",
+      "total_distance_km": 6.36441015625,
+      "activities": 1,
+      "by_type": {
+        "running": 6.36441015625
+      }
     }
   ],
   "recent_activities": [
+    {
+      "date": "2026-12-08",
+      "name": "Wellendingen Laufen",
+      "type": "running",
+      "distance_km": 6.36,
+      "duration_minutes": 37.6,
+      "calories": 484
+    },
     {
       "date": "2026-11-30",
       "name": "Wellendingen Laufen",
@@ -382,14 +401,6 @@
       "distance_km": 7.7,
       "duration_minutes": 43.5,
       "calories": 573
-    },
-    {
-      "date": "2026-10-19",
-      "name": "Wellendingen Laufen",
-      "type": "running",
-      "distance_km": 7.77,
-      "duration_minutes": 44.2,
-      "calories": 513
     }
   ]
 }
