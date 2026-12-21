@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T11:36:49.611079",
+  "generated_at": "2026-12-21T14:11:14.465951",
   "summary": {
-    "total_activities": 75,
-    "total_distance_km": 852.3802835693359,
-    "total_duration_hours": 54.095594067043734,
-    "total_calories": 36479.0,
+    "total_activities": 73,
+    "total_distance_km": 845.9804633789063,
+    "total_duration_hours": 53.429631856282555,
+    "total_calories": 36032.0,
     "by_type": {
       "running": {
-        "count": 43,
-        "total_distance_km": 282.73540075683593,
-        "avg_distance_km": 6.575241878065952,
-        "total_duration_hours": 28.369681218465168,
-        "avg_duration_hours": 0.6597600283363992,
-        "total_calories": 21745.0
+        "count": 41,
+        "total_distance_km": 276.33558056640624,
+        "avg_distance_km": 6.7398922089367375,
+        "total_duration_hours": 27.70371900770399,
+        "avg_duration_hours": 0.6757004636025363,
+        "total_calories": 21298.0
       },
       "cycling": {
         "count": 31,
@@ -35,12 +35,12 @@
   "monthly_trends": [
     {
       "month": "2025-12",
-      "total_activities": 4,
-      "total_distance_km": 15.748630249023437,
+      "total_activities": 2,
+      "total_distance_km": 9.348810058593749,
       "by_type": {
         "running": {
-          "count": 4,
-          "distance_km": 15.748630249023437
+          "count": 2,
+          "distance_km": 9.348810058593749
         }
       }
     },
